@@ -3,7 +3,7 @@
 Ce projet consiste en la réalisation d'une API Backend robuste utilisant l'architecture **MVC** (Modèle-Vue-Contrôleur) avec **Node.js**, **Express** et **MongoDB Atlas**. Il a été réalisé dans le cadre de l'Unité d'Enseignement INF222.
 
 ## 👤 Auteur
-- **Nom :** KUMBAN MARC VIVIEN LONDON
+- **Nom :** KUMBAN MARC VIVIEN LONDONBELL
 - **Cours :** Programmation Backend (INF222)
 - **Date :** 23 Mars 2026
 
